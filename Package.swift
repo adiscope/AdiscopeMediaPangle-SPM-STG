@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaPangle",
-            url: "https://github.com/adiscope/AdiscopeMediaPangle-SPM-STG/releases/download/5.7.0-rc.1/AdiscopeMediaPangle.xcframework.zip",
-            checksum: "ab128a3f42e385baa209e20cf45faa702d5d2b0fe666e4055db98f80270c1604"
+            url: "https://github.com/adiscope/AdiscopeMediaPangle-SPM-STG/releases/download/5.7.0-rc.2/AdiscopeMediaPangle.xcframework.zip",
+            checksum: "2052916ee1ecb98b51403d461e9ac226aae69137e7be27754d25c0decd057a3b"
         ),
     ]
 )
